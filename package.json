@@ -1,0 +1,12 @@
+{
+  "name": "hippocrate-ai",
+  "private": true,
+  "type": "module",
+  "description": "Hippocrate.AI : tuteur IA pour les étudiants en PASS",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
